@@ -5,11 +5,11 @@
 <h1 align="center">Harmonica</h1>
 
 <p align="center">
-  <strong>Self-hosted AI facilitation for group sensemaking and deliberation</strong>
+  <strong>AI facilitation for group sensemaking and deliberation</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/harmonicabot/harmonica-web-app/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
+  <a href="https://github.com/harmonicabot/harmonica-web-app/blob/master/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
   <a href="code_of_conduct.md"><img src="https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg" alt="Contributor Covenant"></a>
   <a href="https://harmonica.chat"><img src="https://img.shields.io/badge/demo-harmonica.chat-purple" alt="Demo"></a>
 </p>
@@ -26,7 +26,7 @@
 
 ## What is Harmonica?
 
-Harmonica is an open-source platform for AI-facilitated group deliberation. Deploy it on your own infrastructure with your choice of LLM—whether self-hosted (Ollama, vLLM) or cloud providers (OpenAI, Anthropic, Google).
+Harmonica is a platform for AI-facilitated group deliberation. It's open-core under the [AGPL license](LICENSE), and this repository is the open core. We host Harmonica for you at [harmonica.chat](https://harmonica.chat). Self-hosting isn't a supported option today.
 
 Instead of scattered feedback forms or unproductive meetings, participants engage in AI-facilitated conversations that surface the *why* behind their perspectives.
 
@@ -50,6 +50,8 @@ Each participant has a private conversation with a custom AI facilitator. Harmon
 - **File uploads** — Attach PDFs and documents for context.
 
 ## Quick Start
+
+These steps run the code on your own computer, for development.
 
 ### Prerequisites
 
@@ -111,7 +113,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | LLM | LlamaIndex with pluggable providers |
 | Vector DB | Qdrant |
 | UI | Tailwind CSS + Radix UI |
-| Hosting | Vercel (or self-hosted) |
+| Hosting | Vercel |
 
 ### LLM Providers
 
