@@ -17,6 +17,8 @@ export async function POST(request: Request) {
       smart_format: 'true',
       model: 'nova-2',
       language: 'en-US', // Change to your language
+      // Opts this request out of Deepgram's Model Improvement Program.
+      mip_opt_out: 'true',
       // Add custom keywords for accuracy if needed:
       // keywords: 'technical:3,specific:2'
     });
